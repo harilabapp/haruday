@@ -19,13 +19,26 @@
   .hero { width: 100%; border-radius: 18px; margin: 24px 0; box-shadow: 0 6px 22px rgba(30,60,40,.12); }
   ul { padding-left: 20px; } li { margin: 4px 0; }
   .btn { display: inline-block; background: #1c2a22; color: #fff; text-decoration: none; font-weight: 600; padding: 12px 20px; border-radius: 14px; margin: 6px 8px 0 0; }
+  .play { display:block; text-align:center; background:#16793f; color:#fff; text-decoration:none; font-weight:700; padding:13px; border-radius:14px; margin:18px 0 0; }
+  h2.sec { font-size:18px; margin:30px 0 10px; }
+  .vid { display:flex; gap:18px; align-items:center; flex-wrap:wrap; }
+  .vid video { width:220px; border-radius:18px; box-shadow:0 6px 22px rgba(30,60,40,.15); background:#000; }
+  .vid p { flex:1 1 200px; margin:0; color:#3c4a42; }
+  .shots { display:flex; gap:10px; overflow-x:auto; padding-bottom:6px; }
+  .shots img { width:170px; flex:none; border-radius:14px; border:1px solid #ece4d6; }
   .muted { color: #627168; font-size: 13px; margin-top: 28px; } a { color: #2F5FA8; }
 </style>
 </head>
 <body>
 <main>
   <div class="top"><img src="icon-512.png" alt="하루한해 아이콘"><div><h1>하루한해</h1><p class="sub">결제 알림을 읽어 대신 적어 주는 가계부</p></div></div>
+  <a class="play" href="https://play.google.com/store/apps/details?id=com.harilabs.haruday&amp;referrer=utm_source%3Dharuday_site">Google Play에서 받기 · 무료</a>
   <img class="hero" src="hero.png" alt="하루한해 화면: 홈, 테마 고르기, 쓴 돈 달력 위젯">
+  <h2 class="sec">15초로 보기</h2>
+  <div class="vid"><video src="short.mp4" autoplay muted loop playsinline preload="metadata" aria-label="하루한해 15초 소개 영상"></video>
+  <p>카드를 쓰면 오는 결제 알림을 하루한해가 읽어서 금액과 가게를 대신 적어 둬요. 나는 <b>잘 썼어 · 그냥 그래 · 아까워</b> 중 하나만 누르면 끝. 돈을 안 쓴 날엔 달력에 도장이 찍혀요.</p></div>
+  <h2 class="sec">앱 화면</h2>
+  <div class="shots"><img src="shots/01-home.jpg" alt="홈: 오늘의 지갑 날씨와 안 쓴 날" loading="lazy"><img src="shots/02-history.jpg" alt="내역: 달력과 지출" loading="lazy"><img src="shots/04-receipt.jpg" alt="한 달 정리 영수증" loading="lazy"><img src="shots/06-year.jpg" alt="한 해 돌아보기" loading="lazy"></div>
   <ul>
     <li><b>결제 알림 자동 적기</b> — 카드·은행·간편결제 알림을 읽어 금액과 가게를 대신 적어요. 알림 내용은 휴대폰 밖으로 나가지 않아요.</li>
     <li><b>안 쓴 날 도장</b> — 돈을 안 쓴 날마다 도장 하나. 한 주·한 달·한 해 돌아보기.</li>
@@ -43,7 +56,7 @@
       <li>앞으로 생길 프로 기능도 함께. 구독이 아니에요.</li>
     </ul>
   </div>
-  <a class="btn" href="https://play.google.com/store/apps/details?id=com.harilabs.haruday">Google Play에서 받기</a>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.harilabs.haruday&amp;referrer=utm_source%3Dharuday_site">Google Play에서 받기</a>
   <p class="muted"><a href="privacy.html">개인정보처리방침</a> · 문의 <a href="mailto:harilab.app@gmail.com">harilab.app@gmail.com</a> · 만든이: HariLab</p>
 </main>
 </body>
